@@ -1,7 +1,7 @@
 ---
-title: "Pass unless the 2.5 price clears"
 format:
   revealjs:
+    title-slide: false
     embed-resources: true
     self-contained-math: true
     slide-number: true
@@ -9,32 +9,30 @@ format:
     height: 720
 ---
 
-## Action
+## Should we bet the closing total?
 
-Pass, unless the forecast clears the Bet365 closing price.
+**Pass at the closing price.** The 2024/25 holdout gives too little evidence to stake a unit using the fitted club strengths.
 
-Stake one unit on the over when \(p > 1/o_{\text{over}}\), one unit on the under when \(1 - p > 1/o_{\text{under}}\), and pass otherwise. \(Q\) is the full-time total, in goals. The line is 2.5.
-
-A pass earns 0. A winning unit pays \(o - 1\). A losing unit costs 1. Staking before \(p\) clears the price is the costlier mistake: the overround makes that stake a negative expected profit.
+The candidate rule backed over 2.5 goals when the forecast probability exceeded the reciprocal of the over price. It used the same test for the under and otherwise passed.
 
 ## Reason
 
-The score is mean profit per match against always passing. On the 380 matches from 16 August 2024 through 25 May 2025:
+| Rule | Net stake units per match |
+|---|---:|
+| Always pass | 0.0000 |
+| Training over-rate | +0.0126 |
+| Club-strength Poisson model | −0.0039 |
 
-- Poisson strengths: **−0.0039** stake units (standard error 0.0546)
-- Training over-rate: **+0.0126** stake units (standard error 0.0555)
-- A pass: **0**
-
-The Poisson rule is 0.0164 behind the training over-rate. The standard error of that gap is 0.0451. The two rules tie on 59.7% of matches.
+On the same matches, Poisson minus baseline was −0.0164 units per match (paired SE 0.0451). One season leaves the ranking uncertain.
 
 ## Risk
 
-A stake the rule places loses the unit **57%** of the time.
+**Passing can miss a winning opportunity.** On the 78 matches where the model passed, forcing its preferred side would have earned 0.0169 units per such match in this sample.
 
-The rule stakes on 302 of the 380 matches. A 95% interval for \(p\) crosses a price that would change the stake on 80% of matches.
+Taking the model's bets carried downside too. Of its 302 stakes, 57% lost the full unit.
 
 ## Value
 
-A call that already knew the winner would earn **+0.931** stake units per match on these prices.
+A forecaster who knew every winner would have earned 0.931 units per match at these prices. That puts an upper bound of **0.934 additional units per match** over the model.
 
-That is **0.934** more than the Poisson rule. A refit that lets attack and defence change by season is worth keeping only if it moves this profit by more than 0.045 stake units per match.
+To estimate an attainable gain, test a time-varying club-strength model on a fresh season with the rule fixed in advance.
