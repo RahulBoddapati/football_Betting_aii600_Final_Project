@@ -1,5 +1,6 @@
 ---
-title: "Project title"
+title: "Should we bet the Premier League closing total?"
+subtitle: "A one-unit decision on 380 matches in 2024/25"
 format:
   revealjs:
     embed-resources: true
@@ -11,16 +12,28 @@ format:
 
 ## Action
 
-What should be done. Replace this sentence.
+**Pass at the closing price.** The 2024/25 holdout gives too little evidence to stake a unit using the fitted club strengths.
+
+The candidate rule backed over 2.5 goals when the forecast probability exceeded the reciprocal of the over price. It used the same test for the under and otherwise passed.
 
 ## Reason
 
-Why, in the decision maker's units. The held-out score in `analysis.ipynb` has to agree with this slide.
+| Rule | Net stake units per match |
+|---|---:|
+| Always pass | 0.0000 |
+| Training over-rate | +0.0126 |
+| Club-strength Poisson model | −0.0039 |
+
+On the same matches, Poisson minus baseline was −0.0164 units per match (paired SE 0.0451). One season leaves the ranking uncertain.
 
 ## Risk
 
-The main risk of the action: a probability or a cost, not the held-out score.
+**Passing can miss a winning opportunity.** On the 78 matches where the model passed, forcing its preferred side would have earned 0.0169 units per such match in this sample.
+
+Taking the model's bets carried downside too. Of its 302 stakes, 57% lost the full unit.
 
 ## Value
 
-What it is worth to be less wrong, in the units of the loss.
+A forecaster who knew every winner would have earned 0.931 units per match at these prices. That puts an upper bound of **0.934 additional units per match** over the model.
+
+To estimate an attainable gain, test a time-varying club-strength model on a fresh season with the rule fixed in advance.

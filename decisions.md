@@ -36,3 +36,11 @@ This file is the history of the project. Append an entry when a choice changes t
 - Why. The draws check the model. They are not used to choose the stake or to score the 380 holdout matches. The maximum likelihood estimate starts from a fixed point and does not use the seed.
 - Alternative. Leave the check unseeded.
 - Revisit. Change the seed only if the check is replaced. The held-out profit does not depend on it.
+
+## 2026-11-24: Recommend passing at the closing price
+
+- Decision. Recommend a zero stake for deployment. Keep the original model rule and its 2024/25 score as the evaluated candidate.
+- Why. The model returned −0.0039 units per match. Its difference from the training over-rate was −0.0164 with paired standard error 0.0451.
+- Alternative. Stake one unit each time the Poisson forecast clears the closing price.
+- Revisit. Test a time-varying strength model on a fresh season with the decision rule fixed in advance.
+- AI usage. OpenAI Codex drafted the recommendation and checked the slide figures against the saved notebook.
