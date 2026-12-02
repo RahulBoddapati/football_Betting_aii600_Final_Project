@@ -44,18 +44,18 @@ Tick every line that the pushed `main` covers. A line you cannot tick needs one 
 
 ## 7. Communicate
 
-- [ ] `presentation.html` is a title slide plus the action, the reason, the risk with a number, and the value of being less wrong. It was rendered from `presentation.qmd` after the last edit to that file. The completed local slides still need to reach main.
+- [x] `presentation.html` covers the action, reason, risk with a number, and value in four slides, following the December 1 Canvas announcement. It was rendered from `presentation.qmd` after the last edit to that file.
 - [x] The key effects are in plain language and in real units.
 - [x] The limits: where the model should not be trusted, what was assumed, and what you would do with more time or data.
 
 ## Repository
 
-- [ ] Names and GitHub usernames are in `README.md`. Local README updated in response to issue 2. The team still needs to merge it.
-- [ ] A group reached `main` through pull requests, and each request names a `decisions.md` entry. The pull request history for each contribution still needs team verification.
+- [x] Names and GitHub usernames are in `README.md`.
+- [ ] A group reached `main` through pull requests, and each request names a `decisions.md` entry. Pull request #1 merged the proposal. The 18 November results were committed straight to `main`, and that commit is not a pull request naming a `decisions.md` entry.
 - [x] `requirements.txt` pins the packages, and `.python-version` is the interpreter that ran the notebook. An R project uses `renv.lock` instead, which records the R version.
 - [x] The `data` release holds the data files, or `data/README.md` gives the command that downloads them from the source. Each file has a SHA-256 there, and the notebook checks it. The notebook on `main` was run from the top and committed with its outputs. Secrets and fitted weights are not in git.
 - [x] The split entry in `decisions.md` records the cutoff date, or the seed and the fraction.
 
 ## Disclosure
 
-- [ ] One line in `README.md`: which AI tools you used, and for what. The local README records the defense work. Each member should confirm their other uses before the merge.
+- [x] One line in `README.md`: which AI tools you used, and for what.

@@ -6,8 +6,7 @@ Follow the [final project lab](https://vsokolov.org/labs/final-project-lab.html)
 
 ## Who
 
-- Sankalpa Banjade (@sambanjade)
-- Rahul Boddapati (@RahulBoddapati)
+Rahul Boddapati (`RahulBoddapati`) and Sankalpa Banjade (`sambanjade`).
 
 ## Fork
 
@@ -54,6 +53,10 @@ Render it once, in the commit you will present, and commit both files. The HTML 
 Leave the data files out of git. A file you are allowed to republish goes on the GitHub release tagged `data`. The release is public. A file the terms let you download but not republish stays off the release: `data/README.md` gives the command that fetches it from the source. The notebook reads a local copy from `data/` either way.
 
 ## Tools
+
+R or Python. Use the language you can explain. AI assistants are allowed. On your fork, add one line to this README: what you used, and for what. You are responsible for everything on `main`, including the parts you did not write.
+
+AI tools: Cursor was used to edit and format the notebook, the slides, and the checklist, and to draft some of the analysis and presentation wording.
 
 OpenAI Codex helped prepare the defense slides, check their numbers against the saved analysis, and review the project checklist.
 

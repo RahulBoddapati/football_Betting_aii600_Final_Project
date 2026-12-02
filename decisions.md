@@ -37,6 +37,13 @@ This file is the history of the project. Append an entry when a choice changes t
 - Alternative. Leave the check unseeded.
 - Revisit. Change the seed only if the check is replaced. The held-out profit does not depend on it.
 
+## 2026-11-25: Keep the rule after the holdout
+
+- Decision. The 29 October rule stays. Stake one unit on the over or the under only when the probability clears the Bet365 closing price, and pass otherwise. The talk states that rule. On the 380 held-out matches, a stake that does not clear the price does not beat a pass.
+- Why. Forcing a stake on the 78 passes earns +0.0035 stake units per holdout match. Betting the preferred side on every match earns −0.0004. The Poisson rule earns −0.0039 and the training over-rate earns +0.0126. None of these is separated from 0 by its standard error.
+- Alternative. Bet a side on every match, or pass every match and drop the price test.
+- Revisit. Change the rule if a later season shows a stake that does not clear the price earning a higher mean profit per match than passing, by more than the standard error.
+
 ## 2026-11-24: Recommend passing at the closing price
 
 - Decision. Recommend a zero stake for deployment. Keep the original model rule and its 2024/25 score as the evaluated candidate.
@@ -44,3 +51,10 @@ This file is the history of the project. Append an entry when a choice changes t
 - Alternative. Stake one unit each time the Poisson forecast clears the closing price.
 - Revisit. Test a time-varying strength model on a fresh season with the decision rule fixed in advance.
 - AI usage. OpenAI Codex drafted the recommendation and checked the slide figures against the saved notebook.
+
+## 2026-12-02: Present the tested rule and the deployment decision
+
+- Decision. Present the 29 October price-threshold rule as the evaluated candidate and recommend passing at the closing price for deployment. Use four content slides for the six-minute Zoom slot.
+- Why. The October rule defines the holdout comparison. The candidate averaged −0.0039 units per match on the holdout, and one season gives too little evidence to recommend staking a unit.
+- Alternative. Deploy the price-threshold rule immediately.
+- Revisit. Compare the threshold rule with passing on a fresh season with the rule fixed in advance.
