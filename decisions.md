@@ -36,3 +36,11 @@ This file is the history of the project. Append an entry when a choice changes t
 - Why. The draws check the model. They are not used to choose the stake or to score the 380 holdout matches. The maximum likelihood estimate starts from a fixed point and does not use the seed.
 - Alternative. Leave the check unseeded.
 - Revisit. Change the seed only if the check is replaced. The held-out profit does not depend on it.
+
+## 2026-12-02: Explain cross-book arbitrage with a worked example
+
+- Decision. Add a standalone explanation and Python example for cross-book arbitrage on the full-time Over/Under 2.5 market.
+- Why. The Poisson rule estimates whether a single stake has positive expected value. An arbitrage calculation uses offered prices on both outcomes to compute an equal payout. The notebook uses Bet365 closing prices, so the cross-book example uses hypothetical quotes.
+- Alternative. Estimate arbitrage frequency from historical prices across multiple books.
+- Revisit. Use historical quotes if contemporaneous prices and comparable settlement terms are available.
+- AI usage. OpenAI Codex drafted the explanation, example, and tests.
