@@ -37,6 +37,13 @@ This file is the history of the project. Append an entry when a choice changes t
 - Alternative. Leave the check unseeded.
 - Revisit. Change the seed only if the check is replaced. The held-out profit does not depend on it.
 
+## 2026-12-02: Explain cross-book arbitrage with a worked example
+
+- Decision. Add a standalone explanation and Python example for cross-book arbitrage on the full-time Over/Under 2.5 market.
+- Why. The Poisson rule estimates whether a single stake has positive expected value. An arbitrage calculation uses offered prices on both outcomes to compute an equal payout. The notebook uses Bet365 closing prices, so the cross-book example uses hypothetical quotes.
+- Alternative. Estimate arbitrage frequency from historical prices across multiple books.
+- Revisit. Use historical quotes if contemporaneous prices and comparable settlement terms are available.
+- AI usage. OpenAI Codex drafted the explanation, example, and tests.
 ## 2026-11-25: Keep the rule after the holdout
 
 - Decision. The 29 October rule stays. Stake one unit on the over or the under only when the probability clears the Bet365 closing price, and pass otherwise. The talk states that rule. On the 380 held-out matches, a stake that does not clear the price does not beat a pass.
